@@ -2,13 +2,13 @@
   "ok": true,
   "scope": "global",
   "username": null,
-  "updatedAt": "2026-12-21T05:41:54.390Z",
+  "updatedAt": "2026-12-21T21:04:23.056Z",
   "totals": {
-    "modelCount": 10787,
-    "allTimeDownloads": 158046368,
-    "last30DaysDownloads": 54298774,
-    "creatorCount": 2467,
-    "meanLifetimeDownloads": 14652
+    "modelCount": 10814,
+    "allTimeDownloads": 160126742,
+    "last30DaysDownloads": 55378663,
+    "creatorCount": 2472,
+    "meanLifetimeDownloads": 14807
   },
   "source": "Hugging Face Hub API · heretic tag + name search"
 }
