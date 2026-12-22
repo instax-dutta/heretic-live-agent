@@ -10,8 +10,8 @@ const nf = new Intl.NumberFormat("en-US");
 // Published snapshot used when the data files are unreachable, and the only
 // figures a text-only retriever ever sees. Refreshed by update-snapshot.mjs;
 // `asOf` dates them so a stale snapshot is honest rather than merely wrong.
-const fallback = { modelCount: 10823, creatorCount: 2478, allTimeDownloads: 160126529, last30DaysDownloads: 55378450 };
-const fallbackAsOf = "2026-12-22T06:44:48.550Z";
+const fallback = { modelCount: 10838, creatorCount: 2486, allTimeDownloads: 162065817, last30DaysDownloads: 56183167 };
+const fallbackAsOf = "2026-12-22T19:20:21.073Z";
 // snapshot:end
 let state = { scope: "global", loading: true, error: "", data: null, lastUpdated: null, validation: "" };
 const requestGate = createRequestGate();
